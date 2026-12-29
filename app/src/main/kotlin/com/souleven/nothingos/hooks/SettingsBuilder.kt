@@ -1622,7 +1622,7 @@ object SettingsBuilder {
                                     val minVal = min ?: 0
                                     val maxVal = max ?: 100
                                     val defInt = defaultVal?.toIntOrNull() ?: minVal
-                                    val unit = if (key.contains("padding")) "dp" else if (key.contains("cap") || key.contains("battery")) "%" else ""
+                                    val unit = if (key.endsWith("_db")) "dB" else if (key.contains("padding")) "dp" else if (key.contains("cap") || key.contains("battery")) "%" else ""
                                     addSeekBar(currentCategory, key, title, summary, minVal, maxVal, defInt, unit, requiresReboot, explicitOrder)
                                 }
                                 tag == "SwitchPreferenceCompat" || tag.endsWith("SwitchPreference") -> {

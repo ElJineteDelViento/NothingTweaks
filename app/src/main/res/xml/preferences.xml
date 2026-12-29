@@ -369,6 +369,25 @@
             app:iconSpaceReserved="false" />
 
         <SwitchPreferenceCompat
+            app:key="pref_volume_boost_enabled"
+            app:title="@string/pref_volume_boost_title"
+            app:summary="@string/pref_volume_boost_summary"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            app:key="pref_volume_boost_db"
+            app:title="@string/pref_volume_boost_db_title"
+            app:summary="@string/pref_volume_boost_db_summary"
+            app:defaultValue="3"
+            app:min="0"
+            android:max="12"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="false"
+            app:dependency="pref_volume_boost_enabled"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
             app:key="ai_clipboard_gemini"
             app:title="@string/pref_ai_clipboard_gemini"
             app:summary="@string/pref_ai_clipboard_gemini_desc"

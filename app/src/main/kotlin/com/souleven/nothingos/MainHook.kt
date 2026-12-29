@@ -28,6 +28,7 @@ import com.souleven.nothingos.hooks.NetworkTrafficHooks
 import com.souleven.nothingos.hooks.BatteryCapHooks
 import com.souleven.nothingos.hooks.PowerButtonHooks
 import com.souleven.nothingos.hooks.VolumeStepsHooks
+import com.souleven.nothingos.hooks.VolumeBoostHooks
 import com.souleven.nothingos.hooks.EssentialKeyHooks
 import com.souleven.nothingos.hooks.IconPackScopeHooks
 import com.souleven.nothingos.hooks.LauncherHooks
@@ -137,6 +138,7 @@ class MainHook : IXposedHookLoadPackage {
             hooks.add("BatteryCapHooks" to BatteryCapHooks())
             hooks.add("PowerButtonHooks" to PowerButtonHooks())
             hooks.add("VolumeStepsHooks" to VolumeStepsHooks())
+            hooks.add("VolumeBoostHooks" to VolumeBoostHooks())
             hooks.add("EssentialKeyHooks" to EssentialKeyHooks())
         }
 

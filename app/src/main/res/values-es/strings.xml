@@ -254,4 +254,8 @@
     <string name="toast_browser_unavailable">No se puede abrir el navegador</string>
     <string name="toast_settings_scope">Integrado en Ajustes. (Asegúrate de que \'Ajustes\' esté marcado en el ámbito de LSPosed)</string>
     <string name="toast_reboot_required">Reinicia tu teléfono para activar esta función.</string>
+    <string name="pref_volume_boost_title">Amplificador de volumen</string>
+    <string name="pref_volume_boost_summary">Sube música, vídeos y juegos por encima del máximo normal. No afecta a las llamadas. Los niveles altos pueden dañar el altavoz o el oído.</string>
+    <string name="pref_volume_boost_db_title">Ganancia del amplificador</string>
+    <string name="pref_volume_boost_db_summary">Volumen extra en dB (0 a 12)</string>
 </resources>
